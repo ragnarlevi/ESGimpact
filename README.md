@@ -11,7 +11,7 @@ The study examines the association between Bloomberg ESG disclosure scores and f
 `esg_data.csv` contains 7,812 firm-year observations covering constituents of three equity indices from December 2015 to December 2022:
 
 | Market code | Index |
-|---|---|---|
+|---|---|
 | `SPX` | S&P 500 (U.S.) |
 | `SXXP` | EURO STOXX 600 (Europe) |
 | `APACD` | Bloomberg APAC Developed Markets Large & Mid Cap Index (Asia-Pacific) |
