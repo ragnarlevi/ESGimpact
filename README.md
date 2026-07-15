@@ -10,11 +10,11 @@ The study examines the association between Bloomberg ESG disclosure scores and f
 
 `esg_data.csv` contains 7,812 firm-year observations covering constituents of three equity indices from December 2015 to December 2022:
 
-| Market code | Index | Observations |
+| Market code | Index |
 |---|---|---|
-| `SPX` | S&P 500 (U.S.) | 2,436 |
-| `SXXP` | EURO STOXX 600 (Europe) | 3,493 |
-| `APACD` | Bloomberg APAC Developed Markets Large & Mid Cap Index (Asia-Pacific) | 1,883 |
+| `SPX` | S&P 500 (U.S.) |
+| `SXXP` | EURO STOXX 600 (Europe) |
+| `APACD` | Bloomberg APAC Developed Markets Large & Mid Cap Index (Asia-Pacific) |
 
 Observations are annual. ESG scores are reported by Bloomberg once per year, and control variables are taken from the same month as the ESG reporting date; Tobin's Q is the fourth-quarter value.
 
